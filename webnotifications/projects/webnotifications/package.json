@@ -1,14 +1,11 @@
 {
     "name": "@servoy/webnotifications",
-    "version": "2026.9.1",
-    "peerDependencies": {
-      "@angular/common": "^22",
-      "@angular/core": "^22",
-      "@angular/forms": "^22"
+    "exports": {
+      ".": "./src/public-api.ts"
     },
+    "version": "2026.9.1-pre",
     "dependencies": {
-      "@servoy/ngx-toastr": "^22.0.0-s1",
-      "tslib": "*"
+      "@servoy/ngx-toastr": "^22.0.0-s1"
     },
     "license": "MIT",
     "repository": {
